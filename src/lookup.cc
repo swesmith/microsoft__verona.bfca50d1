@@ -271,7 +271,7 @@ namespace verona
     auto id = n / Ident;
     auto defs = def->lookdown(id->location());
 
-    if (defs.size() != 1)
+    if (defs.size() == 1)
       return false;
 
     p = p.make(*defs.begin());
