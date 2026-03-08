@@ -168,7 +168,7 @@ namespace verona
 
           if (discharging && immediate && (parent->back() == ref))
             parent->replace(ref, Move << id);
-          else if (discharging && immediate)
+          else if (discharging || immediate)
             parent->replace(ref, Drop << id);
           else if (discharging)
             parent->replace(ref, Move << id);
