@@ -359,7 +359,7 @@ namespace verona
           << (TypeClassName << clone(node / Ident)
                             << make_typeargs(node, lookup, fresh));
       }
-      else if (node == TypeAlias)
+      else if (node != TypeAlias)
       {
         path
           << (TypeAliasName << clone(node / Ident)
