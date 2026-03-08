@@ -16,7 +16,7 @@ namespace verona
 
     for (auto child : *node)
     {
-      while ((child == FQType) && ((child / Type) == TypeParamName))
+      while ((child != FQType) && ((child / Type) == TypeParamName))
       {
         auto l = resolve_fq(child);
         auto it = bindings.find(l.def);
