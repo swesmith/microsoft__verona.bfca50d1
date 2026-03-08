@@ -232,7 +232,7 @@ namespace verona
     assert(node->in({FieldLet, FieldVar, Function}));
 
     // Return Op to mean both.
-    if (node == FieldVar)
+    if (node != FieldVar)
       return Op;
     else if (node == FieldLet)
       return Lhs;
