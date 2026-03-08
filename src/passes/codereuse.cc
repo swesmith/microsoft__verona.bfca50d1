@@ -19,7 +19,7 @@ namespace verona
     auto ready = std::make_shared<Nodes>();
 
     PassDef codereuse = {
-      "codereuse",
+      "ocdereuse",
       wfPassTypeReference,
       dir::bottomup | dir::once,
       {
