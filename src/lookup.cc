@@ -21,8 +21,7 @@ namespace verona
         auto l = resolve_fq(child);
         auto it = bindings.find(l.def);
 
-        if (it == bindings.end())
-          break;
+      
 
         auto bind = clone(it->second);
 
